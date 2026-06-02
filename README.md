@@ -10,9 +10,10 @@ It focuses on building a complete analytical solution for **Sales Performance, M
 --- 
 # Project Objectives 
 ## Sales Analysis 
-### **1.** Create a _[customer performance report](https://github.com/KirandeepMarala/Excel-Sales_Analysis/blob/main/Customer%20Performance%20Report.pdf)_ 
+### **1.** Create a _[customer performance report](https://github.com/varacsp/Excel-Sales-and-Finance-Analytics/blob/main/Customer%20Performance%20Report.pdf)_  
 Developed a comprehensive Customer Performance Report to evaluate customer-level sales performance and identify key growth opportunities. 
-### 2. Market Performance vs Sales Targets 
+### **2.** Conduct a comprehensive comparison between _[market performance and sales targets](https://github.com/varacsp/Excel-Sales-and-Finance-Analytics/blob/main/Market%20Performance%20Vs%20Target.pdf)_
+ 
 Conducted a detailed comparison of market performance against sales targets to measure achievement levels and identify areas requiring attention. 
 ## Purpose of Sales Analytics 
 Enable businesses to monitor, evaluate, and improve sales performance through data-driven insights. 
@@ -56,9 +57,9 @@ This report showcases the top 5 countries by sales revenue. It provides geograph
 * Strengthened market strategy through product and country-level insights.
 ---
 ## Finance Analysis 
-### 1. Profit & Loss Reports by Fiscal Year and Month 
+**1.** Create Profit and Loss (P&L) reports by _[Fiscal Year](https://github.com/varacsp/Excel-Sales-and-Finance-Analytics/blob/main/P%26L%20Statement%20by%20Fiscal%20Year.pdf)_ & _[Months](https://github.com/varacsp/Excel-Sales-and-Finance-Analytics/blob/main/P%26L%20Statement%20by%20Months.pdf)_  
 Created Profit & Loss (P&L) reports by fiscal year and monthly periods to evaluate financial performance over time. 
-### 2. Profit & Loss Reports by Market 
+###  **2.** Create Profit and Loss (P&L) reports by _[Markets](https://github.com/varacsp/Excel-Sales-and-Finance-Analytics/blob/main/P%26L%20Statement%20by%20Markets.pdf)_
 Developed market-level P&L reports to compare profitability across different regions and markets. 
 ## Purpose of Financial Analytics 
 * Evaluate financial performance. 
