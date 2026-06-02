@@ -28,15 +28,23 @@ Enable businesses to monitor, evaluate, and improve sales performance through da
 * Identify high-potential markets for business expansion. 
 --- 
 ## Product Analysis
-### 1. Top 10 Products Report 
+###  **1.** Create _[top 10 products report](https://github.com/varacsp/Excel-Sales-and-Finance-Analytics/blob/main/Top%2010%20Products.pdf)_ 
+
 This report highlights the top 10 products based on sales revenue and compares their performance between 2020 and 2021. It helps identify key revenue-driving products and year-over-year growth trends. 
-### 2. Division Level Report 
+### **2.** Create _[division level report](https://github.com/varacsp/Excel-Sales-and-Finance-Analytics/blob/main/Division%20Level%20Report.pdf)_ 
+
 This report evaluates sales performance across different business divisions. It enables comparison of division-wise revenue and helps identify areas of strength and improvement. 
-### 3. Top & Bottom 5 Products by Quantity Sold 
+
+### **3.** Create _[top and bottom 5 products by quantity sold](https://github.com/varacsp/Excel-Sales-and-Finance-Analytics/blob/main/Top%20and%20Bottom%205%20Products%20by%20Quantity.pdf)_
+
 This report identifies the top 5 and bottom 5 products based on sales quantity. It provides insights into product demand and helps identify high-performing and underperforming products. 
-### 4. New Products – 2021 
+
+###  **4.** Create _[new products 2021 report](https://github.com/varacsp/Excel-Sales-and-Finance-Analytics/blob/main/New%20Products%202021.pdf)_ 
+
 This report analyzes the sales performance of newly launched products in 2021. It helps evaluate product adoption, revenue contribution, and the success of new product introductions. 
-### 5. Top 5 Countries Report 
+
+### **5.** Create _[top 5 countries report](https://github.com/varacsp/Excel-Sales-and-Finance-Analytics/blob/main/Top%205%20Countries.pdf)_
+
 This report showcases the top 5 countries by sales revenue. It provides geographic insights into business performance and helps identify markets with the highest growth potential. 
 ### Purpose of Product Analysis
 * Understand product performance across different categories and time periods.
